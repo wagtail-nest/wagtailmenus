@@ -4,7 +4,9 @@
   "pk": 3,
   "fields": {
     "name": "Testers",
-    "permissions": [1]
+    "permissions": [
+      ["access_admin", "wagtailadmin", "admin"]
+    ]
   }
 }
 ]
